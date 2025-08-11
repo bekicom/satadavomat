@@ -1,0 +1,32 @@
+{
+  "name": "access-control-websocket-server",
+  "version": "1.0.0",
+  "description": "WebSocket server for Access Control events - satadavomat.richman.uz",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "pm2:start": "pm2 start ecosystem.config.js",
+    "pm2:stop": "pm2 stop access-control-server",
+    "pm2:restart": "pm2 restart access-control-server",
+    "pm2:logs": "pm2 logs access-control-server"
+  },
+  "dependencies": {
+    "ws": "^8.14.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "websocket",
+    "access-control",
+    "hikvision",
+    "real-time"
+  ],
+  "author": "Access Control System",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
